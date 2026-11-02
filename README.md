@@ -135,4 +135,4 @@ scripts/scale-test.sh        # two eSignet instances + Redis + nginx, scenarios 
 | Scales horizontally | 21/21 scenarios against two eSignet instances sharing Redis behind a load balancer; R1 across instances: exactly 1 of 100 succeeds ([details](docs/testing.md#scales-horizontally)) |
 | Android on device | silent SSO, consent fallback, re-consent, logout cut-off, rogue refusal |
 
-Details and test data: [docs/testing.md](docs/testing.md).
+Details and test data: [docs/testing.md](docs/testing.md)
